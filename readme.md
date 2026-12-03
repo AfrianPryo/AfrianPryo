@@ -43,10 +43,6 @@ My main stack is Laravel, PHP, JavaScript, and MySQL, and I'm currently learning
 ### GitHub
 
 <div align="center">
-
-<img height="150" src="https://github-readme-stats-eight-theta.vercel.app/api?username=AfrianPryo&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8FB9E3&icon_color=8FB9E3&text_color=c9d1d9&count_private=true" alt="GitHub stats" />
-<img height="150" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AfrianPryo&layout=compact&hide_border=true&bg_color=0d1117&title_color=8FB9E3&text_color=c9d1d9&langs_count=6" alt="Top languages" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AfrianPryo&background=0d1117&ring=8FB9E3&fire=8FB9E3&currStreakLabel=8FB9E3&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=30363d&hide_border=true" alt="Streak" />
 
 <img src="https://github-readme-activity-graphkayan.vercel.app/graph?username=AfrianPryo&bg_color=0d1117&color=c9d1d9&line=8FB9E3&point=ffffff&area=true&area_color=8FB9E3&hide_border=true" alt="Contribution graph" width="98%" />
